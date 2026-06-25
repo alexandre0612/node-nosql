@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:3333
+@user_id = 6a35f33a6069dafd90ee0c0e
+
+### 1. Creating a new user (POST)
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "name": "Carlos",
+    "age": 28,
+    "email": "carlos@example.com"
+}
+
+### 2. Get all users (GET)
+GET {{baseUrl}}/users
+Content-Type: application/json
+
+### 3. Updating an existing user
+PUT {{baseUrl}}/users/{{user_id}}
+Content-Type: application/json
+
+{
+    "name": "Carlos Silva",
+    "age": 30,
+    "email": "carlos.silva@example.com"
+}
+
+### 4. Deleting an user
+DELETE {{baseUrl}}/users/{{user_id}}
+Content-Type: application/json
